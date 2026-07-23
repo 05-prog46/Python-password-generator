@@ -1,2 +1,13 @@
-# Python-password-generator
-A python password generator that creates secure random passwords.
+# Password Generator
+
+A simple Python project that generates strong random passwords.
+
+## Features
+- Custom password length
+- Uppercase letters
+- Lowercase letters
+- Numbers
+- Special characters
+
+## Language Used
+- Python
